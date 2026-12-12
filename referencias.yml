@@ -188,3 +188,51 @@ ley16-1985:
   parent:
     type: Periodical
     title: "Boletín Oficial del Estado"
+eklund2022:
+  type: Anthos
+  title: "From trash to treasure: Exploring how video games are moving from popular culture to cultural heritage"
+  author: ["Eklund, L."]
+  date: 2022
+  serial-number: {doi: "10.26503/dl.v2022i1.1405"}
+  parent:
+    type: Book
+    title: "Proceedings of DiGRA 2022"
+    publisher: "Digital Games Research Association"
+garda2014:
+  type: Article
+  title: "Gry komputerowe jako dziedzictwo kulturowe [Los juegos de ordenador como patrimonio cultural]"
+  author: ["Garda, M. B."]
+  date: 2014
+  page-range: "119-128"
+  serial-number: {doi: "10.18778/2391-8551.1.12"}
+  parent:
+    type: Periodical
+    title: "Replay. The Polish Journal of Game Studies"
+    volume: 1
+    issue: "1"
+pinchbeck2009:
+  type: Anthos
+  title: "Emulation as a strategy for the preservation of games: The KEEP project"
+  author: ["Pinchbeck, D.", "Anderson, D.", "Delve, J.", "Otemu, G.", "Ciuffreda, A.", "Lange, A."]
+  date: 2009
+  serial-number: {doi: "10.26503/dl.v2009i1.476"}
+  parent:
+    type: Book
+    title: "Breaking New Ground: Innovation in Games, Play, Practice and Theory. Proceedings of DiGRA 2009"
+    publisher: "Digital Games Research Association"
+rosenthal2015:
+  type: Report
+  title: "Emulation & virtualization as preservation strategies"
+  author: ["Rosenthal, D. S. H."]
+  date: 2015
+  genre: "Informe"
+  publisher: "Andrew W. Mellon Foundation"
+  url: https://digital.library.unt.edu/ark:/67531/metadc799755/
+kajala2025:
+  type: Thesis
+  title: "When a live service game dies: Players’ perspective on WildStar shutting down"
+  author: ["Kajala, N."]
+  date: 2025
+  genre: "Tesis de máster"
+  publisher: "Tampere University"
+  url: https://trepo.tuni.fi/bitstream/10024/224736/2/KajalaNiilo.pdf
