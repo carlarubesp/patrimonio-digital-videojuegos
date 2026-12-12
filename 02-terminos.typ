@@ -2,7 +2,7 @@
 
 #apartado(clave: <terminos>)[Términos y definiciones]
 
-/ Patrimonio digital: Según la #narra(<unesco2003>), el patrimonio digital comprende todos aquellos recursos de origen digital que solo existen en formato electrónico. En este trabajo se considera patrimonio digital videolúdico, que comprende tres capas principales: el juego jugable, el conocimiento del código y el software del servidor.
+/ Patrimonio digital: Según la #narra(<unesco2003>), el patrimonio digital comprende todos aquellos recursos creados en formato digital o convertidos a él a partir de material analógico. En este trabajo se considera patrimonio digital videolúdico, que comprende tres capas principales: el juego jugable, el conocimiento del código y el software del servidor.
 
 / Conservar: Mantener una copia íntegra del videojuego en un archivo, sin garantizar su uso.
 / Preservar: Mantener el juego jugable, lo que comprende conservar la funcionalidad, aspecto y comportamiento del videojuego en su totalidad @rothenberg1999[p. 4].

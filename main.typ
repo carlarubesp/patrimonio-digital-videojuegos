@@ -9,7 +9,7 @@
   correo: sys.inputs.at("correo", default: ""),
   universidad: "Universidad de Sevilla",
   asignatura: "Tecnología, Informática y Sociedad",
-  fecha: "23/11/2026",
+  fecha: "20/12/2026",
   resumen: include "00-resumen.typ",
 )
 
