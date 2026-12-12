@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Si usas o mencionas este trabajo, cítalo así."
+title: "La pérdida del patrimonio digital: Stop Killing Games y la ética del pirateo"
+type: generic
+authors:
+  - family-names: "Rubio Espiñeira"
+    given-names: "Carla"
+license: CC-BY-4.0
+repository-code: "https://github.com/carlarubesp/patrimonio-digital-videojuegos"
+keywords:
+  - patrimonio digital
+  - preservación de videojuegos
+  - emulación
+  - Stop Killing Games
+  - ética informática
