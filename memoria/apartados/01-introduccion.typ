@@ -1,4 +1,4 @@
-#import "plantilla.typ": *
+#import "../plantilla.typ": *
 
 #apartado[Introducción]
 

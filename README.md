@@ -8,15 +8,19 @@ En redacción.
 
 ## Contenido
 
-- `main.typ`: datos de la portada y orden de los apartados.
-- `plantilla.typ`: formato común.
-- `00-resumen.typ` a `08-anexos.typ`: un archivo por apartado. El 3 se divide en `03-1-…` a `03-6-…`.
-- `referencias.yml`: fuentes citadas. Se añaden a medida que se usan en cada apartado.
+```text
+memoria/
+  main.typ          datos de la portada y orden de los apartados
+  plantilla.typ     formato común
+  referencias.yml   fuentes citadas
+  apartados/        un archivo por apartado
+    03-desarrollo/  un archivo por subapartado del 3
+```
 
 ## Cómo compilarlo
 
 Hace falta [Typst](https://typst.app) 0.15 o posterior y la fuente Libertinus Serif, que viene incluida.
 
 ```bash
-typst compile main.typ
+typst compile memoria/main.typ
 ```

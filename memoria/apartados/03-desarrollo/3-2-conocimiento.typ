@@ -1,3 +1,3 @@
-#import "plantilla.typ": *
+#import "../../plantilla.typ": *
 
 == El conocimiento que guarda el código
