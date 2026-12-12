@@ -236,3 +236,15 @@ kajala2025:
   genre: "Tesis de máster"
   publisher: "Tampere University"
   url: https://trepo.tuni.fi/bitstream/10024/224736/2/KajalaNiilo.pdf
+tomczyk2021:
+  type: Article
+  title: "Evaluation of digital piracy by youths"
+  author: ["Tomczyk, Ł."]
+  date: 2021
+  page-range: "11"
+  serial-number: {doi: "10.3390/fi13010011"}
+  parent:
+    type: Periodical
+    title: "Future Internet"
+    volume: 13
+    issue: "1"
