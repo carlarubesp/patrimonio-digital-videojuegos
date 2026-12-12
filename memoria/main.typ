@@ -1,7 +1,7 @@
 #import "plantilla.typ": *
 
 // El correo no se guarda en el repositorio. Para la entrega:
-//   typst compile --input correo=... main.typ entrega.pdf
+//   typst compile --input correo=... memoria/main.typ entrega.pdf
 
 #show: memoria.with(
   titulo: "La pérdida del patrimonio digital: Stop Killing Games y la ética del pirateo",
@@ -10,15 +10,15 @@
   universidad: "Universidad de Sevilla",
   asignatura: "Tecnología, Informática y Sociedad",
   fecha: "20/12/2026",
-  resumen: include "00-resumen.typ",
+  resumen: include "apartados/00-resumen.typ",
 )
 
-#include "01-introduccion.typ"
-#include "02-terminos.typ"
-#include "03-desarrollo.typ"
-#include "04-discusion.typ"
-#include "05-conclusiones.typ"
-#include "06-agradecimientos.typ"
+#include "apartados/01-introduccion.typ"
+#include "apartados/02-terminos.typ"
+#include "apartados/03-desarrollo.typ"
+#include "apartados/04-discusion.typ"
+#include "apartados/05-conclusiones.typ"
+#include "apartados/06-agradecimientos.typ"
 
 #apartado(nueva: false)[Referencias bibliográficas]
 #{
@@ -35,4 +35,4 @@
   bibliography("referencias.yml", title: none, style: "apa")
 }
 
-#include "08-anexos.typ"
+#include "apartados/08-anexos.typ"

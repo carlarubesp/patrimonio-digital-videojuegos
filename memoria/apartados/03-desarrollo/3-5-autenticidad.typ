@@ -1,3 +1,3 @@
-#import "plantilla.typ": *
+#import "../../plantilla.typ": *
 
 == Autenticidad y vías de preservación
