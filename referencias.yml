@@ -1,3 +1,106 @@
 # Fuentes del trabajo. La clave (salvador2023) es la que se usa en el texto: @salvador2023
 # Las leyes llevan date: 9999 porque APA no les pone año aparte; main.typ lo oculta.
-{}
+nintendo:
+  type: Report
+  title: "Announcement of discontinuation of online services for Nintendo 3DS and Wii U software"
+  author: ["Nintendo"]
+  publisher: "Nintendo Support"
+  url: https://en-americas-support.nintendo.com/app/answers/detail/a_id/63227
+salvador2023:
+  type: Report
+  title: "Survey of the video game reissue market in the United States"
+  author: ["Salvador, P."]
+  date: 2023
+  publisher: "Video Game History Foundation; Software Preservation Network"
+  serial-number: {doi: "10.5281/zenodo.8161056"}
+chalk2023:
+  type: Article
+  title: "The Crew removed from sale, will become unplayable after April 1: ‘We understand this may be disappointing for players still enjoying the game’"
+  author: ["Chalk, A."]
+  date: 2023-12-14
+  url: https://www.pcgamer.com/the-crew-removed-from-sale-will-become-unplayable-after-april-1-we-understand-this-may-be-disappointing-for-players-still-enjoying-the-game/
+  parent:
+    type: Newspaper
+    title: "PC Gamer"
+bonk2024:
+  type: Article
+  title: "Ubisoft is deleting The Crew from players’ libraries, reminding us we own nothing"
+  author: ["Bonk, L."]
+  date: 2024-04-12
+  url: https://www.engadget.com/ubisoft-is-deleting-the-crew-from-players-libraries-reminding-us-we-own-nothing-165328083.html
+  parent:
+    type: Newspaper
+    title: "Engadget"
+comision2026:
+  type: Report
+  title: "Communication from the Commission on the European Citizens’ Initiative (ECI) ‘Stop Destroying Videogames’ (C(2026) 4110 final)"
+  author: ["Comisión Europea"]
+  date: 2026
+  url: https://citizens-initiative.europa.eu/stop-destroying-videogames-commissions-reply-european-citizens-initiative_en
+ley23-2011:
+  type: Article
+  title: "Ley 23/2011, de 29 de julio, de depósito legal"
+  date: 9999
+  url: https://www.boe.es/eli/es/l/2011/07/29/23/con
+  parent:
+    type: Periodical
+    title: "Boletín Oficial del Estado"
+ley8-2022:
+  type: Article
+  title: "Ley 8/2022, de 4 de mayo, por la que se modifica la Ley 23/2011, de 29 de julio, de depósito legal"
+  date: 9999
+  url: https://www.boe.es/eli/es/l/2022/05/04/8
+  parent:
+    type: Periodical
+    title: "Boletín Oficial del Estado"
+acm2018:
+  type: Report
+  title: "ACM code of ethics and professional conduct"
+  author: ["ACM"]
+  date: 2018
+  publisher: "Association for Computing Machinery"
+  url: https://www.acm.org/code-of-ethics
+alincastro2025:
+  type: Article
+  title: "Made to Upgrade: de la preservación y obsolescencia del videojuego en la cultura digital"
+  author: ["Alincastro, A."]
+  date: 2025
+  page-range: "49-67"
+  serial-number: {doi: "10.18682/cdc.vi271.12375"}
+  parent:
+    type: Periodical
+    title: "Cuadernos del Centro de Estudios en Diseño y Comunicación"
+    issue: "271"
+fernandez2023:
+  type: Article
+  title: "Patrimonio sonoro videolúdico: valoración, conservación y sostenibilidad"
+  author: ["Fernández-Cortés, J. P."]
+  date: 2023
+  page-range: "e92000"
+  serial-number: {doi: "10.5209/cdmu.92000"}
+  parent:
+    type: Periodical
+    title: "Cuadernos de Documentación Multimedia"
+    volume: 33
+delgado2022:
+  type: Article
+  title: "Contra las arenas del tiempo, el movimiento abandonware como herramienta de preservación del patrimonio cultural de los videojuegos"
+  author: ["Delgado García-Pomareda, J."]
+  date: 2022
+  page-range: "13-63"
+  url: https://ojs.pei-revista.com/index.php/pei/article/download/34/24
+  parent:
+    type: Periodical
+    title: "Pe. i. Revista de Propiedad Intelectual"
+    issue: "70"
+koscik2019:
+  type: Article
+  title: "Copyright law challenges of preservation of “born-digital” digital content as cultural heritage"
+  author: ["Koščík, M.", "Myška, M."]
+  date: 2019
+  url: https://ejlt.org/index.php/ejlt/article/view/664
+  parent:
+    type: Periodical
+    title: "European Journal of Law and Technology"
+    volume: 10
+    issue: "1"
