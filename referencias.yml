@@ -104,3 +104,87 @@ koscik2019:
     title: "European Journal of Law and Technology"
     volume: 10
     issue: "1"
+unesco2003:
+  type: Report
+  title: "Carta sobre la preservación del patrimonio digital"
+  author: ["UNESCO"]
+  date: 2003
+  url: https://www.unesco.org/es/legal-affairs/charter-preservation-digital-heritage
+rothenberg1999:
+  type: Report
+  title: "Avoiding technological quicksand: Finding a viable technical foundation for digital preservation"
+  author: ["Rothenberg, J."]
+  date: 1999
+  publisher: "Council on Library and Information Resources"
+  serial-number: {doi: "10.5281/zenodo.7754009"}
+dicosmo2017:
+  type: Anthos
+  title: "Software Heritage: Why and how to preserve software source code"
+  author: ["Di Cosmo, R.", "Zacchiroli, S."]
+  date: 2017
+  url: https://hal.science/hal-01590958
+  parent:
+    type: Book
+    title: "iPRES 2017: 14th International Conference on Digital Preservation"
+guttenbrunner2010:
+  type: Article
+  title: "Keeping the game alive: Evaluating strategies for the preservation of console video games"
+  author: ["Guttenbrunner, M.", "Becker, C.", "Rauber, A."]
+  date: 2010
+  page-range: "64-90"
+  serial-number: {doi: "10.2218/ijdc.v5i1.144"}
+  parent:
+    type: Periodical
+    title: "International Journal of Digital Curation"
+    volume: 5
+    issue: "1"
+deeming2013:
+  type: Thesis
+  title: "Abandonware, commercial expatriation and post-commodity fan practice: A study of the Sega Dreamcast"
+  author: ["Deeming, S."]
+  date: 2013
+  genre: "Tesis de máster"
+  publisher: "York University"
+  url: https://yorkspace.library.yorku.ca/bitstreams/05431ed3-d897-41e0-b5b6-a35315e4a914/download
+matas2024:
+  type: Article
+  title: "The out-of-commerce works system: A promise to unlock our heritage digitally"
+  author: ["Matas, A."]
+  date: 2024
+  page-range: "44-53"
+  serial-number: {doi: "10.3311/celisr.37131"}
+  parent:
+    type: Periodical
+    title: "Central European Library and Information Science Review"
+    volume: 1
+    issue: "1"
+dir2019-790:
+  type: Article
+  title: "Directiva (UE) 2019/790 del Parlamento Europeo y del Consejo, de 17 de abril de 2019, sobre los derechos de autor y derechos afines en el mercado único digital y por la que se modifican las Directivas 96/9/CE y 2001/29/CE"
+  date: 9999
+  page-range: "92-125"
+  url: https://eur-lex.europa.eu/eli/dir/2019/790/oj
+  parent:
+    type: Periodical
+    title: "Diario Oficial de la Unión Europea"
+    volume: "L 130"
+lee2018:
+  type: Article
+  title: "Making videogame history: Videogame preservation and copyright law"
+  author: ["Lee, Y. H."]
+  date: 2018
+  page-range: "103-108"
+  serial-number: {doi: "10.4337/ielr.2018.02.03"}
+  parent:
+    type: Periodical
+    title: "Interactive Entertainment Law Review"
+    volume: 1
+    issue: "2"
+ley16-1985:
+  type: Article
+  title: "Ley 16/1985, de 25 de junio, del Patrimonio Histórico Español"
+  date: 9999
+  url: https://www.boe.es/buscar/act.php?id=BOE-A-1985-12534
+  parent:
+    type: Periodical
+    title: "Boletín Oficial del Estado"
