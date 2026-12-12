@@ -44,7 +44,7 @@ He tratado trabajos como "Made to Upgrade: de la preservación y obsolescencia d
 
 Y otros artículos de revista como "Contra las arenas del tiempo, el movimiento abandonware como herramienta de preservación del patrimonio cultural de los videojuegos" que trata el abandonware, proponiendo que sea legal tras 10 años fuera del mercado @delgado2022 y "Copyright Law Challenges of Preservation of 'born-digital' Digital Content as Cultural Heritage" que analiza si el contenido digital debe ser patrimonio cultural, expresando el videojuego como el caso más complejo @koscik2019.
 
-Lo que aporta este trabajo frente a los demás es la fusión entre marco jurídico, autenticidad y ética para entender el patrimonio videolúdico de una manera más extensa, además de tratar el conocimiento del código y la responsabilidad del ingeniero, que no aparecen en las fuentes consultadas, como subtemas junto con una encuesta propia que encapsula todos los tópicos para ver el impacto social de la pérdida de los videojuegos.
+Lo que aporta este trabajo frente a los demás es la fusión entre marco jurídico, autenticidad y ética para entender el patrimonio videolúdico de una manera más extensa, además de tratar el conocimiento del código y la responsabilidad del ingeniero, que las fuentes consultadas no tratan de forma conjunta, como subtemas junto con una encuesta propia que encapsula todos los tópicos para ver el impacto social de la pérdida de los videojuegos.
 
 == Pregunta de investigación y objetivos
 
