@@ -1,0 +1,5 @@
+# El PDF se genera con Typst; la versión entregada va en la release
+*.pdf
+
+# Contiene el correo
+entregar.sh
