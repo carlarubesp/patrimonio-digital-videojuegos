@@ -8,7 +8,7 @@ Mi motivación personal sobre este trabajo viene desde hace mucho tiempo y desde
 
 Mi madre ha sido presidenta de una asociación de patrimonio en mi pueblo, la Asociación Cultural Tomares Patrimonial. Ella lleva investigando sobre el patrimonio físico tomareño desde que yo era pequeña, y me ha ido contagiando su entusiasmo por preservar nuestros bienes comunes y protegerlos, ya que son parte de nuestra historia y determinan cómo hemos llegado a ser lo que somos.
 
-Aparte de mi motivación familiar, también soy una usuaria de videojuegos. Como jugadora es complicado ver cómo los juegos que tanto amo, que han dirigido mi vida y mi adolescencia, empiezan a quedarse obsoletos, a "morir".
+Aparte de mi motivación familiar, también soy una usuaria de videojuegos. Como jugadora, es complicado ver cómo los juegos que tanto amo, que han dirigido mi vida y mi adolescencia, empiezan a quedarse obsoletos, a "morir".
 
 Un ejemplo de esto pasó hace poco, en 2024, cuando cerraron los servidores de la Nintendo 3DS. Siempre he sido una amante de los juegos Zelda, y cuando salió "The Legend of Zelda: Tri Force Heroes" me lo compré. La mecánica principal del juego consiste en jugar en línea con amigos o con desconocidos, ya que para completar el juego es necesario controlar a tres protagonistas, cada uno con diferentes habilidades. Al cerrar los servidores @nintendo, el 8 de abril de 2024, me vi obligada a jugar en el modo solitario, que puede resultar tedioso y complicado ya que tienes que pensar en tres movimientos a la vez e ir cambiando de personaje poco a poco. El modo principal del juego desapareció, dejándolo en un estado parcialmente injugable.
 
@@ -65,7 +65,7 @@ Lo que aporta este trabajo frente a los demás es la fusión entre marco jurídi
 
 #block(sticky: true)[Las subpreguntas de investigación son las siguientes, y serán respondidas a lo largo del trabajo:]
 
-- ¿Qué protección se le da a los videojuegos según la UNESCO, las leyes españolas y andaluzas? ¿Se les denomina patrimonio cultural digital material o inmaterial?
+- ¿Qué protección se les da a los videojuegos según la UNESCO, las leyes españolas y andaluzas? ¿Se les denomina patrimonio cultural digital material o inmaterial?
 - Al finalizar el ciclo de vida del juego, ¿qué se pierde?
 - ¿Qué conocimiento se pierde cuando se pierde el código fuente?
 - ¿Qué es el caso Stop Killing Games? ¿Qué pidieron, qué respondió la Comisión y por qué?

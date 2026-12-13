@@ -248,3 +248,25 @@ tomczyk2021:
     title: "Future Internet"
     volume: 13
     issue: "1"
+posso2023:
+  type: Thesis
+  title: "\"Games need care every once in a while\": Video game re-releases as software restoration"
+  author: ["Posso Granada, D."]
+  date: 2023
+  genre: "Tesis de máster"
+  publisher: "Toronto Metropolitan University"
+  serial-number: {doi: "10.32920/32616267"}
+day2023:
+  type: Report
+  title: "Generalising the fast reciprocal square root algorithm"
+  author: ["Day, M."]
+  date: 2023
+  publisher: "arXiv"
+  serial-number: {doi: "10.48550/arXiv.2307.15600"}
+carmack1997:
+  type: Web
+  title: "DOOM source code release: README"
+  author: ["Carmack, J."]
+  date: 1997-12-23
+  publisher: "id Software"
+  url: https://github.com/id-Software/DOOM
