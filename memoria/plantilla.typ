@@ -40,9 +40,17 @@
   show heading.where(level: 1): set block(below: 1em)
   show heading.where(level: 2): set text(size: 12pt)
   show heading.where(level: 2): set block(above: 1.6em, below: 0.9em)
+  show heading.where(level: 3): set text(size: 11pt)
+  show heading.where(level: 3): set block(above: 1.3em, below: 0.7em)
 
   show figure: set block(above: 1.6em, below: 1.6em)
   show figure.caption: set text(size: 9.5pt)
+  // Pie como en las revistas: «Figura 1.» en negrita y después el texto
+  show figure.caption: it => {
+    strong[#it.supplement #context it.counter.display(it.numbering).]
+    [ ]
+    it.body
+  }
   show figure.where(kind: table): set figure.caption(position: top)
   set table(
     stroke: (x, y) => (
@@ -103,7 +111,8 @@
 }
 
 // Figura con imagen
-#let fig(ruta, pie, ancho: 85%) = figure(image(ruta, width: ancho), caption: pie)
+// Con placement: auto la figura se coloca sola arriba o abajo de la página
+#let fig(ruta, pie, ancho: 85%, placement: none) = figure(image(ruta, width: ancho), caption: pie, placement: placement)
 
 // Nota pequeña debajo de una tabla
 #let con-nota(tabla, nota) = {
@@ -119,3 +128,7 @@
 
 // Mete una ley en la lista de referencias sin escribir nada en el texto
 #let a-la-lista(..claves) = for c in claves.pos() { cite(c, form: none) }
+
+// Subtítulo dentro de una sección, sin número y fuera del índice:
+// #subtitulo[Unión Europea]
+#let subtitulo(titulo) = heading(level: 3, numbering: none, outlined: false, titulo)
