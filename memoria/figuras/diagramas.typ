@@ -17,7 +17,7 @@
   align(left, cuerpo),
 )
 
-// 3.3 · Cronología del caso
+// 3.3, cronología del caso
 #let cronologia = {
   set text(size: 8.5pt)
   set par(justify: false, leading: 0.45em)
