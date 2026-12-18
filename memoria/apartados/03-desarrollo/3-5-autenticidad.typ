@@ -1,6 +1,6 @@
 #import "../../plantilla.typ": *
 
-== Autenticidad y vías de preservación
+== Autenticidad y vías de preservación <autenticidad>
 En el ámbito digital, conservar el videojuego no puede entenderse como
 mantener el cartucho físico. Hay que conservar su funcionamiento, su aspecto
 y la sensación de jugarlo @rothenberg1999[p. 4], y esa experiencia depende

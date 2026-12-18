@@ -1,6 +1,6 @@
 #import "../../plantilla.typ": *
 
-== El marco jurídico
+== El marco jurídico <marco>
 Se analizará el marco jurídico de la Unión Europea, de España y de Andalucía,
 y después se comparará con el de otros países. Primero se analiza la Unión
 Europea desde dos frentes, el de la protección del consumidor, que es una
