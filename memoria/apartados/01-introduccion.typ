@@ -24,7 +24,7 @@ del juego consiste en jugar en línea con amigos o con desconocidos, ya que para
 completar el juego es necesario controlar a tres protagonistas, cada uno con
 diferentes habilidades. Al cerrar los servidores @nintendo, el 8 de abril de
 2024, me vi obligada a jugar en el modo solitario, que puede resultar tedioso y
-complicado ya que tienes que pensar en tres movimientos a la vez e ir cambiando
+complicado, ya que tienes que pensar en tres movimientos a la vez e ir cambiando
 de personaje poco a poco. El modo principal del juego desapareció, dejándolo en
 un estado parcialmente injugable.
 
@@ -61,7 +61,7 @@ conducta voluntario para el sector @comision2026.
 
 Todos estos datos nos enseñan que existe un hueco fundamental entre conservar y
 preservar. Tenemos leyes, como la Ley 23/2011 de depósito legal modificada por
-la Ley 8/2022, que conservan videojuegos pero no los mantienen jugables para el
+la Ley 8/2022, que conservan videojuegos, pero no los mantienen jugables para el
 público.#a-la-lista(<ley23-2011>, <ley8-2022>)
 
 == Relación con el temario
@@ -96,7 +96,7 @@ debe permanecer jugable" @alincastro2025[p. 58].
 
 #narra(<fernandez2023>), musicólogo, analiza principalmente los problemas existentes al conservar la música y el sonido de los videojuegos en su ensayo llamado "Patrimonio sonoro videolúdico: valoración, conservación y sostenibilidad".
 
-Y otros artículos de revista como "Contra las arenas del tiempo, el movimiento
+También he tratado artículos de revista como "Contra las arenas del tiempo, el movimiento
 abandonware como herramienta de preservación del patrimonio cultural de los
 videojuegos" que trata el abandonware, proponiendo que sea legal tras 10 años
 fuera del mercado @delgado2022 y "Copyright Law Challenges of Preservation of
@@ -108,7 +108,7 @@ Lo que aporta este trabajo frente a los demás es la fusión entre marco jurídi
 autenticidad y ética para entender el patrimonio videolúdico de una manera
 más extensa, además de tratar el conocimiento del código y la responsabilidad
 del ingeniero, que las fuentes consultadas no tratan de forma conjunta, como
-subtemas junto con una encuesta propia que encapsula todos los tópicos para ver
+subtemas junto con una encuesta propia que encapsula todos los temas para ver
 el impacto social de la pérdida de los videojuegos.
 
 == Pregunta de investigación y objetivos
@@ -145,7 +145,7 @@ el impacto social de la pérdida de los videojuegos.
   [
     + Se acepta más descargar sin permiso un juego descatalogado que uno a la venta.
     + Se acepta más descargar sin permiso un juego de una gran editora que el de un estudio indie.
-    + La mayoría cree que al comprar un juego digital, adquiere el juego, no una licencia de uso.
+    + La mayoría cree que, al comprar un juego digital, adquiere el juego, no una licencia de uso.
     + La mayoría no sabe que descargar sin permiso para uso propio es ilegal, aunque normalmente no sea delito.
     + La mayoría percibe que un juego deja de funcionar porque la tecnología envejece, no por una decisión de la empresa.
     + La mayoría apoya que los videojuegos se protejan por ley como patrimonio cultural.

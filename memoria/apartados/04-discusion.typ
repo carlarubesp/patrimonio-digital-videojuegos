@@ -60,7 +60,7 @@ definición de autenticidad que uso en este trabajo.
 
 #subtitulo[Taxonomía ética de la copia]
 Sobre la primera pregunta de investigación, los siguientes criterios son los que
-importan más a la hora de ponderar sobre la ética de la emulación:
+importan más a la hora de ponderar la ética de la emulación (@tab-criterios).
 
 #figure(
   table(
