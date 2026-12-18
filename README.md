@@ -26,7 +26,6 @@ Cuando una empresa cierra los servidores de un videojuego o lo retira de la vent
 5. Conclusiones y recomendaciones
 6. Agradecimientos
 7. Referencias bibliográficas
-8. Anexos
 
 ## Metodología
 

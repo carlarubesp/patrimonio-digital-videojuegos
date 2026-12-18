@@ -35,4 +35,3 @@
   bibliography("referencias.yml", title: none, style: "apa")
 }
 
-#include "apartados/08-anexos.typ"
