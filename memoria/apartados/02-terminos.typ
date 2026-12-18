@@ -25,7 +25,7 @@
 
 #block(sticky: true)[Siguiendo el Tema 5 de la asignatura:]
 
-/ Moral: normas y valores que orientan a una comunidad.
-/ Ética: las razones que justifican esas normas.
-/ Deontología: lo que exige el rol profesional, como los códigos de la ACM y el IEEE.
-/ Derecho: las obligaciones exigibles públicamente.
+/ Moral: Normas y valores que orientan a una comunidad.
+/ Ética: Las razones que justifican esas normas.
+/ Deontología: Lo que exige el rol profesional, como los códigos de la ACM y el IEEE.
+/ Derecho: Las obligaciones exigibles públicamente.
