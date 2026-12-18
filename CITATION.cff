@@ -2,6 +2,8 @@ cff-version: 1.2.0
 message: "Si usas o mencionas este trabajo, cítalo así."
 title: "La pérdida del patrimonio digital: Stop Killing Games y la ética del pirateo"
 type: generic
+version: "1.0.0"
+date-released: "2026-12-18"
 authors:
   - family-names: "Rubio Espiñeira"
     given-names: "Carla"
@@ -13,3 +15,4 @@ keywords:
   - emulación
   - Stop Killing Games
   - ética informática
+  - propiedad intelectual
