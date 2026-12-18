@@ -1,3 +1,3 @@
 #import "../plantilla.typ": *
 
-#apartado[Discusión]
+#apartado(clave: <discusion>)[Discusión]

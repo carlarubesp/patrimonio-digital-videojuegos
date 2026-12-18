@@ -1,6 +1,6 @@
 #import "../../plantilla.typ": *
 
-== Encuestas externas y resultados de la encuesta propia
+== Encuestas externas y resultados de la encuesta propia <encuesta>
 
 En las bases de datos consultadas no se ha encontrado ninguna encuesta de opinión
 sobre la preservación de videojuegos comparable a esta. Lo más cercano es
