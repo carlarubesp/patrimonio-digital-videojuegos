@@ -285,3 +285,43 @@ ubisoft2025:
   author: ["Ubisoft"]
   date: 2025-10-16
   url: https://www.ubisoft.com/en-ca/game/the-crew/the-crew-2/news-updates/zs6ZFyLEQvKbFskEJZolR
+tfue2016:
+  type: Article
+  title: "Versión consolidada del Tratado de Funcionamiento de la Unión Europea"
+  date: 9999
+  url: https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:12016E/TXT
+  parent:
+    type: Periodical
+    title: "Diario Oficial de la Unión Europea"
+    issue: "C 202"
+ley4-2026:
+  type: Article
+  title: "Ley 4/2026, de 24 de marzo, de Patrimonio Cultural de Andalucía"
+  date: 9999
+  url: https://www.boe.es/buscar/act.php?id=BOE-A-2026-9798
+  parent:
+    type: Periodical
+    title: "Boletín Oficial del Estado"
+trlpi1996:
+  type: Article
+  title: "Real Decreto Legislativo 1/1996, de 12 de abril, por el que se aprueba el texto refundido de la Ley de Propiedad Intelectual"
+  date: 9999
+  url: https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930
+  parent:
+    type: Periodical
+    title: "Boletín Oficial del Estado"
+cp1995:
+  type: Article
+  title: "Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal"
+  date: 9999
+  url: https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444
+  parent:
+    type: Periodical
+    title: "Boletín Oficial del Estado"
+erickson2025:
+  type: Report
+  title: "Technological protection measures and digital preservation: Evidence from video games"
+  author: ["Erickson, K.", "Rodriguez Perez, F."]
+  date: 2025
+  publisher: "Knowledge Rights 21; CREATe, University of Glasgow"
+  serial-number: {doi: "10.5281/zenodo.14165368"}

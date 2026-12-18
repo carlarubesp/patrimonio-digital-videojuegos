@@ -1,6 +1,6 @@
 #import "../../plantilla.typ": *
 
-== El caso Stop Killing Games
+== El caso Stop Killing Games <skg>
 El 31/03/2024, Ubisoft cerró los servidores del juego The Crew, un juego que llevaba en línea
 desde 2014 @chalk2023, y revocó las licencias de todas las personas que lo habían comprado @bonk2024.
 The Crew era un videojuego puramente en línea. Tenía un modo de campaña
