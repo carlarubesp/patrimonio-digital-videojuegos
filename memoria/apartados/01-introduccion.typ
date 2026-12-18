@@ -1,6 +1,6 @@
 #import "../plantilla.typ": *
 
-#apartado[Introducción]
+#apartado(clave: <introduccion>)[Introducción]
 
 == Motivación
 
