@@ -37,7 +37,7 @@ consolas que no funcionan y soportes degradados @rothenberg1999 @guttenbrunner20
 Además, no solo se pierde el juego jugable, sino que se pierden el conocimiento del
 código, el servidor, parches creados por la empresa y elementos pertinentes a la
 comunidad, como mods, creaciones hechas dentro del videojuego o incluso las relaciones
-sociales @pinchbeck2009 @rosenthal2015 @kajala2025. A partir de esto, debemos entender
+sociales @pinchbeck2009 @rosenthal2015 @kajala2025. A partir de esto, hay que entender
 cómo funciona la legislación ahora mismo en torno a los videojuegos.
 
 En la normativa consultada no se ha encontrado ninguna ley que obligue a que los
@@ -49,7 +49,7 @@ videojuegos en el depósito legal. Fernández-Cortés describe este avance como 
 Aunque, a diferencia de los editores de libros, las plataformas que distribuyen
 contenido digital no suelen estar obligadas al depósito legal @koscik2019[p. 10].
 
-Podemos comparar España con otros lugares. En Polonia, en 2014, la obligación al
+Se puede comparar España con otros lugares. En Polonia, en 2014, la obligación al
 depósito legal existía, pero pocos editores la cumplían, a menudo años después del
 lanzamiento del videojuego y con reediciones, en vez de entregar el original. Los
 medios que garantizan el cumplimiento de la obligación existen, pero nunca se aplican

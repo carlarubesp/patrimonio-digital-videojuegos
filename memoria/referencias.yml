@@ -325,3 +325,28 @@ erickson2025:
   date: 2025
   publisher: "Knowledge Rights 21; CREATe, University of Glasgow"
   serial-number: {doi: "10.5281/zenodo.14165368"}
+valevski2025:
+  type: Anthos
+  title: "Diffusion models are real-time game engines"
+  author: ["Valevski, D.", "Leviathan, Y.", "Arar, M.", "Fruchter, S."]
+  date: 2025
+  serial-number: {doi: "10.48550/arXiv.2408.14837"}
+  parent:
+    type: Book
+    title: "International Conference on Learning Representations (ICLR 2025)"
+kanervisto2025:
+  type: Article
+  title: "World and human action models towards gameplay ideation"
+  author: ["Kanervisto, A.", "Bignell, D.", "Wen, L. Y.", "Grayson, M.", "Georgescu, R.", "Valcárcel Macua, S.", "Tan, S. Z.", "Rashid, T.", "Pearce, T.", "Cao, Y.", "Lemkhenter, A.", "Jiang, C.", "Costello, G.", "Gupta, G.", "Tot, M.", "Ishida, S.", "Gupta, T.", "Arora, U.", "White, R. W.", "Devlin, S.", "Morrison, C.", "Hofmann, K."]
+  date: 2025
+  page-range: "656-663"
+  serial-number: {doi: "10.1038/s41586-025-08600-3"}
+  parent:
+    type: Periodical
+    title: "Nature"
+    volume: 638
+pretendo:
+  type: Repository
+  title: "Pretendo Network"
+  author: ["Pretendo Network"]
+  url: https://github.com/PretendoNetwork

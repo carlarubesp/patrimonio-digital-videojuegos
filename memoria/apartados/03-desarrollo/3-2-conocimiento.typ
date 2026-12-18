@@ -1,6 +1,6 @@
 #import "../../plantilla.typ": *
 
-== El conocimiento que guarda el código
+== El conocimiento que guarda el código <conocimiento>
 
 De las tres capas distinguidas en el apartado @patrimonio[], la del código es la que
 menos se ve. Aunque el jugador nunca llega a tenerla, es una fuente de información
@@ -57,7 +57,7 @@ fuera porque usaba una biblioteca de sonido con derechos de autor de terceros, y
 programador reconoció que no sabía qué había pasado con la versión para Windows
 @carmack1997.
 
-Sobre este problema, debemos preguntarnos si la emulación podría resolver la pérdida
+Cabe preguntarse si la emulación podría resolver la pérdida
 del código, pero según la propia definición de emulación (véase el apartado
 @terminos[]), esto sería imposible, ya que lo que se emula es el ejecutable, no el
 código fuente. Por ello, la conservación del código depende de la empresa que lo

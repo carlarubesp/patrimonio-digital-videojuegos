@@ -15,7 +15,7 @@ ya que al registrar la iniciativa consideró que nada de lo que pedía quedaba
 fuera de sus competencias @comision2026[p. 2], pero decidió no hacerlo porque
 le parecía desproporcionada (véase el apartado @skg[]). También explica que la
 Comisión no puede decidir si un videojuego es patrimonio o no, eso compete a los
-Estados, en nuestro caso España.
+Estados, en este caso España.
 
 En España, la ley existente de patrimonio es de 1985 y no tiene en cuenta
 los videojuegos, pero sí admite un documento "incluso" en "soportes
