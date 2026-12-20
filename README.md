@@ -2,7 +2,7 @@
 
 Trabajo académico de **Carla Rubio Espiñeira** para la asignatura *Tecnología, Informática y Sociedad* de la Universidad de Sevilla (diciembre de 2026).
 
-**[Descargar el PDF (v1.0.1)](https://github.com/carlarubesp/patrimonio-digital-videojuegos/releases/tag/v1.0.1)**
+**[Descargar el PDF (v1.0.2)](https://github.com/carlarubesp/patrimonio-digital-videojuegos/releases/tag/v1.0.2)**
 
 ## De qué trata
 
@@ -76,7 +76,7 @@ El PDF de cada versión entregada está en la sección de [*releases*](https://g
   author       = {Rubio Espi{\~n}eira, Carla},
   title        = {La p{\'e}rdida del patrimonio digital: {Stop Killing Games} y la {\'e}tica del pirateo},
   year         = {2026},
-  version      = {1.0.1},
+  version      = {1.0.2},
   month        = dec,
   howpublished = {Trabajo de asignatura, Tecnolog{\'i}a, Inform{\'a}tica y Sociedad, Universidad de Sevilla},
   url          = {https://github.com/carlarubesp/patrimonio-digital-videojuegos}

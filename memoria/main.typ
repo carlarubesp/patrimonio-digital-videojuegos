@@ -32,6 +32,8 @@
   }
   show "Recuperado ": ""
   show link: set text(lang: "en")
+  // Las direcciones que caben en una línea no se parten, para poder copiarlas
+  show link: it => if type(it.dest) == str and it.dest.len() <= 85 { box(it) } else { it }
   bibliography("referencias.yml", title: none, style: "apa")
 }
 
