@@ -60,7 +60,7 @@ definición de autenticidad que uso en este trabajo.
 
 #subtitulo[Taxonomía ética de la copia]
 Sobre la primera pregunta de investigación, los siguientes criterios son los que
-importan más a la hora de ponderar la ética de la emulación (@tab-criterios).
+importan más a la hora de ponderar la ética de la copia (@tab-criterios).
 
 #figure(
   table(
@@ -83,13 +83,14 @@ de videojuegos (@tab-casos).
 #figure(
   con-nota(
     table(
-      columns: (1.6fr, auto, auto, 1fr, auto, auto, 1fr),
-      align: (left, center, center, left, center, center, left),
-      table.header[Caso][¿A la \ venta?][¿Comprado \ antes?][Finalidad][¿Lucro?][Daño \ previsible][Valoración],
-      [Juego comprado que dejó de funcionar (_The Crew_, _Tri Force Heroes_)], [No], [Sí], [Jugar], [No], [Nulo], [Defendible],
-      [Juego descatalogado y sin reedición], [No], [No], [Jugar, preservar o investigar], [No], [Casi nulo], [Defendible con matices],
-      [Juego que sigue a la venta o se ha reeditado], [Sí], [No], [Jugar], [No], [Alto], [No defendible],
-      [Copia para venderla], [Da igual], [Da igual], [Ganar dinero], [Sí], [Alto], [Nunca],
+      columns: (1.6fr, auto, auto, 1fr, auto, auto, auto, 1fr),
+      align: (left, center, center, left, center, center, center, left).map(a => a + horizon),
+      inset: (x: 6pt, y: 6.5pt),
+      table.header[Caso][¿A la \ venta?][¿Comprado \ antes?][Finalidad][¿Lucro?][¿Titular \ localizable?][Daño \ previsible][Valoración],
+      [Juego comprado que dejó de funcionar (_The Crew_, _Tri Force Heroes_)], [No], [Sí], [Jugar], [No], [Sí], [Nulo], [Defendible],
+      [Juego descatalogado y sin reedición], [No], [No], [Jugar, preservar o investigar], [No], [No siempre], [Casi nulo], [Defendible con matices],
+      [Juego que sigue a la venta o se ha reeditado], [Sí], [No], [Jugar], [No], [Sí], [Alto], [No defendible],
+      [Copia para venderla], [Da igual], [Da igual], [Ganar dinero], [Sí], [Da igual], [Alto], [Nunca],
     ),
   )[El daño previsible se refiere a las ventas que pierde el titular.],
   caption: [Criterios aplicados a cuatro casos tipo.],
@@ -105,19 +106,21 @@ descatalogados que no se copian se pierden para siempre. Además, el daño
 económico es casi nulo, porque la empresa ya no lo vende, pero debemos entender
 la *virtud* de quien lo copia. Es decir, no es honesto usar que el juego es
 antiguo como excusa para no pagarlo, pero sí es legítimo copiarlo porque está
-descatalogado y comprarlo si se reedita.
+descatalogado y comprarlo si se reedita. Además, si no se puede localizar
+al titular, tampoco hay a quién pedirle permiso.
 
 El tercer y cuarto caso ya *no son defendibles*. Si el juego sigue a la venta,
-no debería emularse, y lo mismo si se crea una copia para venderlo, que encima
-está castigado por el Código Penal.
+no debería descargarse sin pagarlo, y lo mismo si se crea una copia para
+venderlo, que encima está castigado por el Código Penal.
 
-Además, los encuestados coinciden en gran parte. En la encuesta, el 90~% acepta
-descargar un juego que ya no se vende, pero solo el 29~% lo acepta si sigue a la
+Además, los encuestados coinciden en gran parte. En la encuesta, el 91~% acepta
+descargar un juego que ya no se vende, pero solo el 30~% lo acepta si sigue a la
 venta y es de una gran editora (véase el apartado @encuesta[]). La gente también
-se fija en quién lo publica, porque con los estudios indie baja al 11~%, aunque
+se fija en quién lo publica, porque con los estudios indie baja al 12~%, aunque
 ese criterio no se ha incluido, ya que, aunque un estudio indie sufriría todavía
 más daño, copiar un juego que sigue a la venta tampoco es defendible si es de
-una empresa grande. Para finalizar, solo el 28,7~% sabe lo que dice la ley, así
+una empresa grande. Para finalizar, ni siquiera en el grupo español sabe la
+mayoría lo que dice la ley (acierta el 40,7~%), así
 que muchos juzgan estas copias por lo que les parece justo más que por lo que
 es legal. Como recuerda el Tema 7, cumplir la ley no equivale a una *evaluación
 ética completa*.
@@ -130,7 +133,7 @@ responsabilidad, que en este caso se reparte entre las empresas, los ingenieros
 y los legisladores.
 
 En primer lugar, son las *empresas* las que deciden cuándo se cierra un juego,
-y así lo percibe también el 84,4~% de los encuestados. Por ello, considero
+y así lo percibe también el 83,5~% de los encuestados. Por ello, considero
 que deberían planificar el fin de vida del juego desde su diseño, como plantea
 el Tema 7, y no solo su lanzamiento. Ubisoft añadió un *modo sin conexión* a
 _The Crew 2_ @ubisoft2025, lo que demuestra que es posible, aunque no lo hizo
@@ -165,7 +168,7 @@ muchas personas siguen disfrutando. Mientras tanto, el mantenimiento de los
 juegos cerrados recae en la comunidad, que lo asume sin remuneración, lo cual
 considero un reparto injusto de las cargas. Existen, además, ejemplos de que
 se puede ir más allá, como Francia, que exige las claves del DRM en el depósito
-legal @erickson2025[p. 38], y el 78,7~% de los encuestados apoya que los
+legal @erickson2025[p. 38], y el 80,5~% de los encuestados apoya que los
 videojuegos se protejan por ley.
 
 #subtitulo[Limitaciones]
@@ -173,6 +176,6 @@ Aun así, hay que tener en cuenta las limitaciones de este trabajo. La encuesta
 se difundió entre contactos y en una comunidad muy implicada en el tema, por
 lo que *no es representativa*, y casi todo el grupo bilingüe ya conocía Stop
 Killing Games. Además, las preguntas sobre la ley se referían a la legislación
-española, solo se han utilizado fuentes de acceso abierto y, como el código de
+española y no se preguntó el país de residencia, solo se han utilizado fuentes de acceso abierto y, como el código de
 conducta todavía no existe, el _ethics washing_ solo puede plantearse como un
 riesgo.

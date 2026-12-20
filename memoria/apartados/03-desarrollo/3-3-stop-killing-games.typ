@@ -62,7 +62,7 @@ Aunque la respuesta es negativa, propone una serie de alternativas
 @comision2026[pp. 12-13]:
 - Empezar a hablar con la industria antes de finales de 2026 para estudiar un código de
   conducta voluntario.
-- Hacer un informe sobre la Directiva 2019/770 antes de finales de 2026.
+- Hacer un informe sobre la Directiva 2019/770 antes de finales de 2026.#a-la-lista(<dir2019-770>)
 - Hacer concienciación sobre estas situaciones colaborando con autoridades y organizaciones
   de consumo.
 
