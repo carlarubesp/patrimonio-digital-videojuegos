@@ -90,10 +90,9 @@
     #fecha
     #v(1cm)
   ]
-  pagebreak()
-
-  // Resumen e índice
+  pagebreak()  // Resumen e índice, cada uno en su página
   resumen
+  pagebreak(weak: true)
   {
     show outline.entry.where(level: 1): set block(above: 1em)
     show outline.entry.where(level: 1): set text(weight: "bold")

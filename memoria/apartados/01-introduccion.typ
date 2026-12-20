@@ -164,6 +164,6 @@ Se revisó la normativa existente (BOE, DOUE, Comisión Europea), y se hicieron
 dos estudios de caso, Stop Killing Games, a partir del cierre de The Crew, y
 Tri Force Heroes como caso propio. Aparte, se hizo una encuesta en Google Forms
 de 13 preguntas que fue difundida por WhatsApp, Reddit y Discord del 17/11/2026
-al 10/12/2026, con un número final de encuestados de 122 personas. H1 y H2 se
+al 20/12/2026, con un número final de encuestados de 133 personas. H1 y H2 se
 contrastaron con la prueba de Wilcoxon y H3 a H6 con una prueba binomial frente
 al 50~%, con $alpha = "0,05"$.

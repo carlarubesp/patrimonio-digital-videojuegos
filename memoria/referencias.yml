@@ -158,12 +158,22 @@ matas2024:
     title: "Central European Library and Information Science Review"
     volume: 1
     issue: "1"
+dir2019-770:
+  type: Article
+  title: "Directiva (UE) 2019/770 del Parlamento Europeo y del Consejo, de 20 de mayo de 2019, relativa a determinados aspectos de los contratos de suministro de contenidos y servicios digitales"
+  date: 9999
+  page-range: "1-27"
+  url: https://eur-lex.europa.eu/eli/dir/2019/770/oj/spa
+  parent:
+    type: Periodical
+    title: "Diario Oficial de la Unión Europea"
+    volume: "L 136"
 dir2019-790:
   type: Article
   title: "Directiva (UE) 2019/790 del Parlamento Europeo y del Consejo, de 17 de abril de 2019, sobre los derechos de autor y derechos afines en el mercado único digital y por la que se modifican las Directivas 96/9/CE y 2001/29/CE"
   date: 9999
   page-range: "92-125"
-  url: https://eur-lex.europa.eu/eli/dir/2019/790/oj
+  url: https://eur-lex.europa.eu/eli/dir/2019/790/oj/spa
   parent:
     type: Periodical
     title: "Diario Oficial de la Unión Europea"
@@ -174,7 +184,7 @@ lee2018:
   author: ["Lee, Y. H."]
   date: 2018
   page-range: "103-108"
-  serial-number: {doi: "10.4337/ielr.2018.02.03"}
+  url: https://eprints.whiterose.ac.uk/id/eprint/137835/
   parent:
     type: Periodical
     title: "Interactive Entertainment Law Review"
